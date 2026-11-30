@@ -3,11 +3,11 @@
   "sport": "nfl",
   "market": "nfl_game_total",
   "date_et": "2026-11-24",
-  "exported_at_utc": "2026-11-28T15:50:07.968154Z",
+  "exported_at_utc": "2026-11-30T15:50:10.474778Z",
   "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
   "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
   "row_count": 15,
-  "graded_count": 4,
+  "graded_count": 14,
   "complete": false,
   "rows": [
     {
@@ -18,11 +18,11 @@
       "proj_value": 40.23,
       "proj_prob": null,
       "market_value": 42.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 42.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -1.77,
+      "graded_at": "2026-11-29T22:07:45.264994Z"
     },
     {
       "entity_key": "2026_12_BAL_HOU",
@@ -32,11 +32,11 @@
       "proj_value": 45.51,
       "proj_prob": null,
       "market_value": 46.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 49.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -3.49,
+      "graded_at": "2026-11-29T22:07:45.264994Z"
     },
     {
       "entity_key": "2026_12_CAR_TB",
@@ -102,11 +102,11 @@
       "proj_value": 42.92,
       "proj_prob": null,
       "market_value": 41.0,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 29.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 13.92,
+      "graded_at": "2026-11-30T06:07:41.263116Z"
     },
     {
       "entity_key": "2026_12_NE_LAC",
@@ -116,11 +116,11 @@
       "proj_value": 42.47,
       "proj_prob": null,
       "market_value": 35.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 45.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -2.53,
+      "graded_at": "2026-11-30T01:07:42.251865Z"
     },
     {
       "entity_key": "2026_12_NO_CIN",
@@ -130,11 +130,11 @@
       "proj_value": 48.5,
       "proj_prob": null,
       "market_value": 50.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 28.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 20.5,
+      "graded_at": "2026-11-29T22:07:45.264994Z"
     },
     {
       "entity_key": "2026_12_NYG_IND",
@@ -144,11 +144,11 @@
       "proj_value": 45.49,
       "proj_prob": null,
       "market_value": 41.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 64.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -18.51,
+      "graded_at": "2026-11-29T22:07:45.264994Z"
     },
     {
       "entity_key": "2026_12_NYJ_MIA",
@@ -158,11 +158,11 @@
       "proj_value": 42.17,
       "proj_prob": null,
       "market_value": 41.0,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 35.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 7.17,
+      "graded_at": "2026-11-29T22:07:45.264994Z"
     },
     {
       "entity_key": "2026_12_PHI_DAL",
@@ -186,11 +186,11 @@
       "proj_value": 44.6,
       "proj_prob": null,
       "market_value": 46.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 37.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 7.6,
+      "graded_at": "2026-11-30T02:07:42.242715Z"
     },
     {
       "entity_key": "2026_12_TEN_JAX",
@@ -200,11 +200,11 @@
       "proj_value": 47.15,
       "proj_prob": null,
       "market_value": 47.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 57.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -9.85,
+      "graded_at": "2026-11-29T22:07:45.264994Z"
     },
     {
       "entity_key": "2026_12_WAS_ARI",
@@ -214,11 +214,11 @@
       "proj_value": 45.01,
       "proj_prob": null,
       "market_value": 41.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 44.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 1.01,
+      "graded_at": "2026-11-30T02:07:42.242715Z"
     }
   ]
 }
