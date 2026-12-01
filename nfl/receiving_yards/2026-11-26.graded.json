@@ -3,12 +3,12 @@
   "sport": "nfl",
   "market": "nfl_rec_yds",
   "date_et": "2026-11-26",
-  "exported_at_utc": "2026-11-30T15:50:08.118095Z",
+  "exported_at_utc": "2026-12-01T15:50:18.226761Z",
   "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
   "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
   "row_count": 77,
-  "graded_count": 63,
-  "complete": false,
+  "graded_count": 77,
+  "complete": true,
   "rows": [
     {
       "entity_key": "2026_12_CAR_TB:00-0031610",
@@ -18,11 +18,11 @@
       "proj_value": 32.7,
       "proj_prob": null,
       "market_value": 27.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 14.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 18.7,
+      "graded_at": "2026-12-01T06:07:42.512799Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0033921",
@@ -32,11 +32,11 @@
       "proj_value": 30.1,
       "proj_prob": null,
       "market_value": 23.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 39.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -8.9,
+      "graded_at": "2026-12-01T06:07:42.610255Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0036555",
@@ -46,11 +46,11 @@
       "proj_value": 18.7,
       "proj_prob": null,
       "market_value": 18.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 22.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -3.3,
+      "graded_at": "2026-12-01T06:07:42.656047Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0036919",
@@ -60,11 +60,11 @@
       "proj_value": 19.8,
       "proj_prob": null,
       "market_value": 16.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 23.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -3.2,
+      "graded_at": "2026-12-01T06:07:42.707721Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0037005",
@@ -74,11 +74,11 @@
       "proj_value": 25.4,
       "proj_prob": null,
       "market_value": 19.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 5.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 20.4,
+      "graded_at": "2026-12-01T06:07:42.750531Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0037614",
@@ -88,11 +88,11 @@
       "proj_value": 19.6,
       "proj_prob": null,
       "market_value": 9.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 5.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 14.6,
+      "graded_at": "2026-12-01T06:07:42.793132Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0038129",
@@ -102,11 +102,11 @@
       "proj_value": 27.3,
       "proj_prob": null,
       "market_value": 28.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 60.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -32.7,
+      "graded_at": "2026-12-01T06:07:42.841928Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0039361",
@@ -116,11 +116,11 @@
       "proj_value": 15.4,
       "proj_prob": null,
       "market_value": 17.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 13.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 2.4,
+      "graded_at": "2026-12-01T06:07:42.887589Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0039491",
@@ -130,11 +130,11 @@
       "proj_value": 36.7,
       "proj_prob": null,
       "market_value": 43.0,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 162.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -125.3,
+      "graded_at": "2026-12-01T06:07:42.933246Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0040124",
@@ -144,11 +144,11 @@
       "proj_value": 63.1,
       "proj_prob": null,
       "market_value": 55.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 77.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -13.9,
+      "graded_at": "2026-12-01T06:07:42.978950Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0040129",
@@ -158,11 +158,11 @@
       "proj_value": 45.0,
       "proj_prob": null,
       "market_value": 34.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 74.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -29.0,
+      "graded_at": "2026-12-01T06:07:43.024762Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0040187",
@@ -172,11 +172,11 @@
       "proj_value": 18.9,
       "proj_prob": null,
       "market_value": 10.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 19.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -0.100000000000001,
+      "graded_at": "2026-12-01T06:07:43.070673Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0040237",
@@ -186,11 +186,11 @@
       "proj_value": 27.3,
       "proj_prob": null,
       "market_value": 15.5,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 23.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": 4.3,
+      "graded_at": "2026-12-01T06:07:43.116141Z"
     },
     {
       "entity_key": "2026_12_CAR_TB:00-0041048",
@@ -200,11 +200,11 @@
       "proj_value": 21.8,
       "proj_prob": null,
       "market_value": 26.0,
-      "actual_value": null,
-      "result": null,
+      "actual_value": 46.0,
+      "result": "graded",
       "correct": null,
-      "error": null,
-      "graded_at": null
+      "error": -24.2,
+      "graded_at": "2026-12-01T06:07:43.164904Z"
     },
     {
       "entity_key": "2026_12_CHI_DET:00-0032464",
