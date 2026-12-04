@@ -1,0 +1,73 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — daily pre-game snapshot",
+  "sport": "nba",
+  "market": "nba_game_ml",
+  "date_et": "2026-12-04",
+  "models": [
+    "nba_game_v1"
+  ],
+  "exported_at_utc": "2026-12-04T15:50:04.879495Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Predictions as logged BEFORE the games. Grading fields are null by construction here — results land in a separate <date>.graded.json in a later commit, and this file is never edited after it is committed.",
+  "row_count": 2,
+  "rows": [
+    {
+      "sport": "nba",
+      "market": "nba_game_ml",
+      "model": "nba_game_v1",
+      "entity_key": "660e53501179ad96e6e960f9b259529e",
+      "game_date": "2026-12-05",
+      "away": "BOS",
+      "home": "DET",
+      "away_name": "Boston Celtics",
+      "home_name": "Detroit Pistons",
+      "label": "BOS at DET -- DET win probability",
+      "proj_value": null,
+      "proj_prob": 0.517085,
+      "market_value": 0.426736,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-04T15:20:50.065324Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 8.0,
+        "commence_time": "2026-12-06T00:40:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": 2.5,
+        "market_hours_before_tip": 33.830489
+      }
+    },
+    {
+      "sport": "nba",
+      "market": "nba_game_ml",
+      "model": "nba_game_v1",
+      "entity_key": "c831f17ecf92e2899770e70dd077daad",
+      "game_date": "2026-12-05",
+      "away": "MEM",
+      "home": "POR",
+      "away_name": "Memphis Grizzlies",
+      "home_name": "Portland Trail Blazers",
+      "label": "MEM at POR -- POR win probability",
+      "proj_value": null,
+      "proj_prob": 0.585723,
+      "market_value": 0.644729,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-04T15:20:50.065324Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 7.0,
+        "commence_time": "2026-12-06T03:10:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": -4.5,
+        "market_hours_before_tip": 36.330489
+      }
+    }
+  ]
+}
