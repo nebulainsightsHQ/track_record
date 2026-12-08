@@ -1,0 +1,42 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — graded results",
+  "sport": "nba",
+  "market": "nba_game_total",
+  "date_et": "2026-12-04",
+  "exported_at_utc": "2026-12-08T15:50:05.122689Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
+  "row_count": 2,
+  "graded_count": 2,
+  "complete": true,
+  "rows": [
+    {
+      "entity_key": "660e53501179ad96e6e960f9b259529e",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-05",
+      "label": "BOS at DET -- total points",
+      "proj_value": 218.447243,
+      "proj_prob": null,
+      "market_value": 207.5,
+      "actual_value": 220.0,
+      "result": "graded",
+      "correct": null,
+      "error": -1.55275700000001,
+      "graded_at": "2026-12-08T15:20:50.377485Z"
+    },
+    {
+      "entity_key": "c831f17ecf92e2899770e70dd077daad",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-05",
+      "label": "MEM at POR -- total points",
+      "proj_value": 222.806618,
+      "proj_prob": null,
+      "market_value": 224.5,
+      "actual_value": 190.0,
+      "result": "graded",
+      "correct": null,
+      "error": 32.806618,
+      "graded_at": "2026-12-08T15:20:50.377485Z"
+    }
+  ]
+}
