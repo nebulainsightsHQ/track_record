@@ -1,0 +1,56 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — daily pre-game snapshot",
+  "sport": "soccer",
+  "market": "soccer_game_home",
+  "date_et": "2026-12-10",
+  "models": [
+    "soccer_game_v0_1_20260913"
+  ],
+  "exported_at_utc": "2026-12-10T16:20:07.282715Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Predictions as logged BEFORE the games. Grading fields are null by construction here — results land in a separate <date>.graded.json in a later commit, and this file is never edited after it is committed.",
+  "row_count": 1,
+  "rows": [
+    {
+      "sport": "soccer",
+      "market": "soccer_game_home",
+      "model": "soccer_game_v0_1_20260913",
+      "entity_key": "8355d2b362515c39c6512b7ae68a9ee1",
+      "game_date": "2026-12-12",
+      "away": "Paris FC",
+      "home": "Paris Saint Germain",
+      "away_name": "Paris FC",
+      "home_name": "Paris SG",
+      "label": "Paris FC at Paris Saint Germain -- Paris Saint Germain win probability",
+      "proj_value": null,
+      "proj_prob": 0.719683,
+      "market_value": 0.639728043979396,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-10T16:01:10.625021Z",
+      "graded_at": null,
+      "extra": {
+        "slot": "primary",
+        "league": "france_ligue_one",
+        "season": 2026,
+        "lead_hours": 48.25,
+        "kickoff_utc": "2026-12-12T16:15:00Z",
+        "market_p_away": 0.16679690343333034,
+        "market_p_draw": 0.1934750525872741,
+        "market_p_home": 0.6397280439793955,
+        "season_source": "derived",
+        "proj_draw_prob": 0.168449,
+        "name_resolution": "learned/learned",
+        "market_1x2_books": 14,
+        "proj_lambda_away": 0.934389,
+        "proj_lambda_home": 2.555,
+        "proj_away_win_prob": 0.111868,
+        "proj_home_win_prob": 0.719683,
+        "market_1x2_snapshot": "2026-11-30",
+        "market_snapshot_type": "opening"
+      }
+    }
+  ]
+}
