@@ -1,0 +1,56 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — graded results",
+  "sport": "soccer",
+  "market": "soccer_game_ou",
+  "date_et": "2026-12-14",
+  "exported_at_utc": "2026-12-15T15:50:05.318214Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
+  "row_count": 3,
+  "graded_count": 3,
+  "complete": true,
+  "rows": [
+    {
+      "entity_key": "1d1a2c119065ac2e071edcbb245bed65",
+      "model": "soccer_game_v0_1_20260913",
+      "game_date": "2026-12-14",
+      "label": "Celta Vigo at Espanyol -- over 2.5 goals",
+      "proj_value": null,
+      "proj_prob": 0.433905,
+      "market_value": 2.5,
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": true,
+      "error": 0.433905,
+      "graded_at": "2026-12-15T13:00:49.411579Z"
+    },
+    {
+      "entity_key": "3687b7421ae896a7d4f204ac3a424207",
+      "model": "soccer_game_v0_1_20260913",
+      "game_date": "2026-12-14",
+      "label": "Tottenham Hotspur at Hull City -- over 2.5 goals",
+      "proj_value": null,
+      "proj_prob": 0.459739,
+      "market_value": 2.5,
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": true,
+      "error": 0.459739,
+      "graded_at": "2026-12-15T13:00:49.411579Z"
+    },
+    {
+      "entity_key": "69e8360e54f526b39c6a48eb5082592d",
+      "model": "soccer_game_v0_1_20260913",
+      "game_date": "2026-12-14",
+      "label": "Monza at Juventus -- over 2.5 goals",
+      "proj_value": null,
+      "proj_prob": 0.657821,
+      "market_value": 2.5,
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": true,
+      "error": -0.342179,
+      "graded_at": "2026-12-15T13:00:49.411579Z"
+    }
+  ]
+}

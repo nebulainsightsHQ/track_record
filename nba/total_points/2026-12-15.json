@@ -1,0 +1,73 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — daily pre-game snapshot",
+  "sport": "nba",
+  "market": "nba_game_total",
+  "date_et": "2026-12-15",
+  "models": [
+    "nba_game_v1"
+  ],
+  "exported_at_utc": "2026-12-15T15:50:05.250339Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Predictions as logged BEFORE the games. Grading fields are null by construction here — results land in a separate <date>.graded.json in a later commit, and this file is never edited after it is committed.",
+  "row_count": 2,
+  "rows": [
+    {
+      "sport": "nba",
+      "market": "nba_game_total",
+      "model": "nba_game_v1",
+      "entity_key": "bade1318616ed803656414ff90a37fb5",
+      "game_date": "2026-12-15",
+      "away": "DEN",
+      "home": "POR",
+      "away_name": "Denver Nuggets",
+      "home_name": "Portland Trail Blazers",
+      "label": "DEN at POR -- total points",
+      "proj_value": 223.726781,
+      "proj_prob": null,
+      "market_value": 233.5,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-15T15:20:50.097268Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 12.0,
+        "commence_time": "2026-12-16T04:10:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": 1.5,
+        "market_hours_before_tip": 13.331316
+      }
+    },
+    {
+      "sport": "nba",
+      "market": "nba_game_total",
+      "model": "nba_game_v1",
+      "entity_key": "e57194a2289b9f9bbc6466242a468a0b",
+      "game_date": "2026-12-15",
+      "away": "SAS",
+      "home": "CLE",
+      "away_name": "San Antonio Spurs",
+      "home_name": "Cleveland Cavaliers",
+      "label": "SAS at CLE -- total points",
+      "proj_value": 225.048916,
+      "proj_prob": null,
+      "market_value": 224.5,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-15T15:20:50.097268Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 12.0,
+        "commence_time": "2026-12-16T01:11:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": 4.5,
+        "market_hours_before_tip": 10.347982
+      }
+    }
+  ]
+}
