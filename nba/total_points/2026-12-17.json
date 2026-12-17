@@ -1,0 +1,102 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — daily pre-game snapshot",
+  "sport": "nba",
+  "market": "nba_game_total",
+  "date_et": "2026-12-17",
+  "models": [
+    "nba_game_v1"
+  ],
+  "exported_at_utc": "2026-12-17T15:50:04.778565Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Predictions as logged BEFORE the games. Grading fields are null by construction here — results land in a separate <date>.graded.json in a later commit, and this file is never edited after it is committed.",
+  "row_count": 3,
+  "rows": [
+    {
+      "sport": "nba",
+      "market": "nba_game_total",
+      "model": "nba_game_v1",
+      "entity_key": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "game_date": "2026-12-17",
+      "away": "ATL",
+      "home": "DEN",
+      "away_name": "Atlanta Hawks",
+      "home_name": "Denver Nuggets",
+      "label": "ATL at DEN -- total points",
+      "proj_value": 230.794079,
+      "proj_prob": null,
+      "market_value": 233.5,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-17T15:20:50.547804Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 12.0,
+        "commence_time": "2026-12-18T02:10:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": -4.5,
+        "market_hours_before_tip": 11.330801
+      }
+    },
+    {
+      "sport": "nba",
+      "market": "nba_game_total",
+      "model": "nba_game_v1",
+      "entity_key": "bbac99a30df5c40cf51a325fe9bc2847",
+      "game_date": "2026-12-17",
+      "away": "DAL",
+      "home": "PHI",
+      "away_name": "Dallas Mavericks",
+      "home_name": "Philadelphia 76ers",
+      "label": "DAL at PHI -- total points",
+      "proj_value": 225.270165,
+      "proj_prob": null,
+      "market_value": 225.0,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-17T15:20:50.547804Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 12.0,
+        "commence_time": "2026-12-18T00:10:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": -7.5,
+        "market_hours_before_tip": 9.330801
+      }
+    },
+    {
+      "sport": "nba",
+      "market": "nba_game_total",
+      "model": "nba_game_v1",
+      "entity_key": "e70266663a38061d0040939fdb73dfbf",
+      "game_date": "2026-12-17",
+      "away": "POR",
+      "home": "IND",
+      "away_name": "Portland Trail Blazers",
+      "home_name": "Indiana Pacers",
+      "label": "POR at IND -- total points",
+      "proj_value": 226.566289,
+      "proj_prob": null,
+      "market_value": 227.0,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-17T15:20:50.547804Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 12.0,
+        "commence_time": "2026-12-18T00:10:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": 2.0,
+        "market_hours_before_tip": 9.330801
+      }
+    }
+  ]
+}
