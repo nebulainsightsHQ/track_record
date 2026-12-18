@@ -1,0 +1,56 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — graded results",
+  "sport": "nba",
+  "market": "nba_game_total",
+  "date_et": "2026-12-17",
+  "exported_at_utc": "2026-12-18T15:50:04.872604Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
+  "row_count": 3,
+  "graded_count": 3,
+  "complete": true,
+  "rows": [
+    {
+      "entity_key": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-17",
+      "label": "ATL at DEN -- total points",
+      "proj_value": 230.794079,
+      "proj_prob": null,
+      "market_value": 233.5,
+      "actual_value": 237.0,
+      "result": "graded",
+      "correct": null,
+      "error": -6.20592099999999,
+      "graded_at": "2026-12-18T15:20:51.662353Z"
+    },
+    {
+      "entity_key": "bbac99a30df5c40cf51a325fe9bc2847",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-17",
+      "label": "DAL at PHI -- total points",
+      "proj_value": 225.270165,
+      "proj_prob": null,
+      "market_value": 225.0,
+      "actual_value": 219.0,
+      "result": "graded",
+      "correct": null,
+      "error": 6.27016499999999,
+      "graded_at": "2026-12-18T15:20:51.662353Z"
+    },
+    {
+      "entity_key": "e70266663a38061d0040939fdb73dfbf",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-17",
+      "label": "POR at IND -- total points",
+      "proj_value": 226.566289,
+      "proj_prob": null,
+      "market_value": 227.0,
+      "actual_value": 208.0,
+      "result": "graded",
+      "correct": null,
+      "error": 18.566289,
+      "graded_at": "2026-12-18T15:20:51.662353Z"
+    }
+  ]
+}
