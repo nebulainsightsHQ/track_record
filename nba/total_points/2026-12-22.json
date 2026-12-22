@@ -1,0 +1,102 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — daily pre-game snapshot",
+  "sport": "nba",
+  "market": "nba_game_total",
+  "date_et": "2026-12-22",
+  "models": [
+    "nba_game_v1"
+  ],
+  "exported_at_utc": "2026-12-22T15:50:04.517254Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Predictions as logged BEFORE the games. Grading fields are null by construction here — results land in a separate <date>.graded.json in a later commit, and this file is never edited after it is committed.",
+  "row_count": 3,
+  "rows": [
+    {
+      "sport": "nba",
+      "market": "nba_game_total",
+      "model": "nba_game_v1",
+      "entity_key": "579feb8412bfc62b1689f8f81b86796d",
+      "game_date": "2026-12-22",
+      "away": "DAL",
+      "home": "GSW",
+      "away_name": "Dallas Mavericks",
+      "home_name": "Golden State Warriors",
+      "label": "DAL at GSW -- total points",
+      "proj_value": 223.899438,
+      "proj_prob": null,
+      "market_value": 227.5,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-22T15:20:50.552912Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 12.0,
+        "commence_time": "2026-12-23T03:40:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": -3.5,
+        "market_hours_before_tip": 12.829447
+      }
+    },
+    {
+      "sport": "nba",
+      "market": "nba_game_total",
+      "model": "nba_game_v1",
+      "entity_key": "d21907eacb8c50d2d52ce084bc76c9e6",
+      "game_date": "2026-12-22",
+      "away": "TOR",
+      "home": "WAS",
+      "away_name": "Toronto Raptors",
+      "home_name": "Washington Wizards",
+      "label": "TOR at WAS -- total points",
+      "proj_value": 219.818474,
+      "proj_prob": null,
+      "market_value": 221.5,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-22T15:20:50.552912Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 12.0,
+        "commence_time": "2026-12-23T00:10:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": -1.0,
+        "market_hours_before_tip": 9.329447
+      }
+    },
+    {
+      "sport": "nba",
+      "market": "nba_game_total",
+      "model": "nba_game_v1",
+      "entity_key": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+      "game_date": "2026-12-22",
+      "away": "DET",
+      "home": "OKC",
+      "away_name": "Detroit Pistons",
+      "home_name": "Oklahoma City Thunder",
+      "label": "DET at OKC -- total points",
+      "proj_value": 220.552327,
+      "proj_prob": null,
+      "market_value": 219.0,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-22T15:20:50.552912Z",
+      "graded_at": null,
+      "extra": {
+        "season": 2027,
+        "market_books": 12.0,
+        "commence_time": "2026-12-23T01:10:00+00:00",
+        "feature_nan_rate": 0.0,
+        "market_spread_home": -1.5,
+        "market_hours_before_tip": 10.329447
+      }
+    }
+  ]
+}

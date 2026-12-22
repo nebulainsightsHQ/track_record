@@ -3,12 +3,12 @@
   "sport": "nfl",
   "market": "nfl_game_ml",
   "date_et": "2026-12-15",
-  "exported_at_utc": "2026-12-18T15:50:06.180363Z",
+  "exported_at_utc": "2026-12-22T15:50:07.283702Z",
   "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
   "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
   "row_count": 16,
-  "graded_count": 1,
-  "complete": false,
+  "graded_count": 16,
+  "complete": true,
   "rows": [
     {
       "entity_key": "2026_15_ATL_WAS",
@@ -18,11 +18,11 @@
       "proj_value": null,
       "proj_prob": 0.6323,
       "market_value": 0.693,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": false,
+      "error": 0.6323,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_BAL_PIT",
@@ -33,10 +33,10 @@
       "proj_prob": 0.5849,
       "market_value": 0.5655,
       "actual_value": null,
-      "result": null,
+      "result": "void",
       "correct": null,
       "error": null,
-      "graded_at": null
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_CHI_BUF",
@@ -46,11 +46,11 @@
       "proj_value": null,
       "proj_prob": 0.6339,
       "market_value": 0.5711,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": true,
+      "error": -0.3661,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_CIN_CAR",
@@ -60,11 +60,11 @@
       "proj_value": null,
       "proj_prob": 0.4304,
       "market_value": 0.36,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": false,
+      "error": -0.5696,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_CLE_NYG",
@@ -74,11 +74,11 @@
       "proj_value": null,
       "proj_prob": 0.5307,
       "market_value": 0.5798,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": true,
+      "error": -0.4693,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_DAL_LA",
@@ -88,11 +88,11 @@
       "proj_value": null,
       "proj_prob": 0.6857,
       "market_value": 0.6409,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": true,
+      "error": -0.3143,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_DEN_LV",
@@ -102,11 +102,11 @@
       "proj_value": null,
       "proj_prob": 0.3069,
       "market_value": 0.2843,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": true,
+      "error": 0.3069,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_DET_MIN",
@@ -116,11 +116,11 @@
       "proj_value": null,
       "proj_prob": 0.4843,
       "market_value": 0.6397,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": true,
+      "error": 0.4843,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_IND_TEN",
@@ -130,11 +130,11 @@
       "proj_value": null,
       "proj_prob": 0.3551,
       "market_value": 0.5011,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": false,
+      "error": -0.6449,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_JAX_HOU",
@@ -144,11 +144,11 @@
       "proj_value": null,
       "proj_prob": 0.4553,
       "market_value": 0.5636,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": true,
+      "error": 0.4553,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_MIA_GB",
@@ -158,11 +158,11 @@
       "proj_value": null,
       "proj_prob": 0.7601,
       "market_value": 0.8718,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": true,
+      "error": -0.2399,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_NE_KC",
@@ -172,11 +172,11 @@
       "proj_value": null,
       "proj_prob": 0.6435,
       "market_value": 0.8261,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": false,
+      "error": 0.6435,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_NO_TB",
@@ -186,11 +186,11 @@
       "proj_value": null,
       "proj_prob": 0.6706,
       "market_value": 0.7241,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": false,
+      "error": 0.6706,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_NYJ_ARI",
@@ -200,11 +200,11 @@
       "proj_value": null,
       "proj_prob": 0.4366,
       "market_value": 0.3771,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": true,
+      "error": 0.4366,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_SEA_PHI",
@@ -214,11 +214,11 @@
       "proj_value": null,
       "proj_prob": 0.2601,
       "market_value": 0.167,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": true,
+      "error": 0.2601,
+      "graded_at": "2026-12-22T08:08:01.848910Z"
     },
     {
       "entity_key": "2026_15_SF_LAC",
