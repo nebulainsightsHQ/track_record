@@ -1,0 +1,56 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — graded results",
+  "sport": "nba",
+  "market": "nba_game_ml",
+  "date_et": "2026-12-22",
+  "exported_at_utc": "2026-12-28T17:32:24.403648Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
+  "row_count": 3,
+  "graded_count": 3,
+  "complete": true,
+  "rows": [
+    {
+      "entity_key": "579feb8412bfc62b1689f8f81b86796d",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-22",
+      "label": "DAL at GSW -- GSW win probability",
+      "proj_value": null,
+      "proj_prob": 0.511148,
+      "market_value": 0.58056,
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": false,
+      "error": 0.511148,
+      "graded_at": "2026-12-28T17:30:53.568653Z"
+    },
+    {
+      "entity_key": "d21907eacb8c50d2d52ce084bc76c9e6",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-22",
+      "label": "TOR at WAS -- WAS win probability",
+      "proj_value": null,
+      "proj_prob": 0.324599,
+      "market_value": 0.51638,
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": false,
+      "error": -0.675401,
+      "graded_at": "2026-12-28T17:30:53.568653Z"
+    },
+    {
+      "entity_key": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-22",
+      "label": "DET at OKC -- OKC win probability",
+      "proj_value": null,
+      "proj_prob": 0.619863,
+      "market_value": 0.528689,
+      "actual_value": 0.0,
+      "result": "graded",
+      "correct": false,
+      "error": 0.619863,
+      "graded_at": "2026-12-28T17:30:53.568653Z"
+    }
+  ]
+}
