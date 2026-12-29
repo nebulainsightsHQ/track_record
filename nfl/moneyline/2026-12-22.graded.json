@@ -3,12 +3,12 @@
   "sport": "nfl",
   "market": "nfl_game_ml",
   "date_et": "2026-12-22",
-  "exported_at_utc": "2026-12-28T17:32:24.404104Z",
+  "exported_at_utc": "2026-12-29T21:02:49.076164Z",
   "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
   "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
   "row_count": 16,
-  "graded_count": 15,
-  "complete": false,
+  "graded_count": 16,
+  "complete": true,
   "rows": [
     {
       "entity_key": "2026_16_ARI_NO",
@@ -172,11 +172,11 @@
       "proj_value": null,
       "proj_prob": 0.7126,
       "market_value": 0.7015,
-      "actual_value": null,
-      "result": null,
-      "correct": null,
-      "error": null,
-      "graded_at": null
+      "actual_value": 1.0,
+      "result": "graded",
+      "correct": true,
+      "error": -0.2874,
+      "graded_at": "2026-12-29T20:46:51.816591Z"
     },
     {
       "entity_key": "2026_16_SF_KC",
