@@ -1,0 +1,70 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — graded results",
+  "sport": "nba",
+  "market": "nba_game_total",
+  "date_et": "2026-12-29",
+  "exported_at_utc": "2026-12-30T17:41:34.068733Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Results for the predictions in the matching pre-game file. That file is unchanged; this one is refreshed until every row is graded.",
+  "row_count": 4,
+  "graded_count": 4,
+  "complete": true,
+  "rows": [
+    {
+      "entity_key": "0e023bf1f7ff2a61820cef4bd15c82ba",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-29",
+      "label": "MIL at OKC -- total points",
+      "proj_value": 225.735825,
+      "proj_prob": null,
+      "market_value": 223.5,
+      "actual_value": 220.0,
+      "result": "graded",
+      "correct": null,
+      "error": 5.73582500000001,
+      "graded_at": "2026-12-30T17:39:56.811702Z"
+    },
+    {
+      "entity_key": "4e44986e2a5932d1265491ca01915564",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-29",
+      "label": "CHI at ATL -- total points",
+      "proj_value": 226.659089,
+      "proj_prob": null,
+      "market_value": 231.5,
+      "actual_value": 223.0,
+      "result": "graded",
+      "correct": null,
+      "error": 3.65908899999999,
+      "graded_at": "2026-12-30T17:39:56.811702Z"
+    },
+    {
+      "entity_key": "b219621a6cfcc507d0aaf8290c2600e0",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-29",
+      "label": "MIA at DAL -- total points",
+      "proj_value": 230.877678,
+      "proj_prob": null,
+      "market_value": 231.5,
+      "actual_value": 214.0,
+      "result": "graded",
+      "correct": null,
+      "error": 16.877678,
+      "graded_at": "2026-12-30T17:39:56.811702Z"
+    },
+    {
+      "entity_key": "e8c2d04da871e5407475648c46072552",
+      "model": "nba_game_v1",
+      "game_date": "2026-12-29",
+      "label": "ORL at CHA -- total points",
+      "proj_value": 212.432641,
+      "proj_prob": null,
+      "market_value": 206.5,
+      "actual_value": 181.0,
+      "result": "graded",
+      "correct": null,
+      "error": 31.432641,
+      "graded_at": "2026-12-30T17:39:56.811702Z"
+    }
+  ]
+}
