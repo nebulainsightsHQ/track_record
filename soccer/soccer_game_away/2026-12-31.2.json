@@ -1,0 +1,56 @@
+{
+  "ledger": "nebulainsightsHQ/track_record — daily pre-game snapshot",
+  "sport": "soccer",
+  "market": "soccer_game_away",
+  "date_et": "2026-12-31",
+  "models": [
+    "soccer_game_v0_1_20260913"
+  ],
+  "exported_at_utc": "2026-12-31T16:20:05.111489Z",
+  "source": "public.predictions_log (Supabase) — the immutable snapshot-then-grade log behind nebulainsights.net/odds/track_record.html",
+  "note": "Predictions as logged BEFORE the games. Grading fields are null by construction here — results land in a separate <date>.graded.json in a later commit, and this file is never edited after it is committed.",
+  "row_count": 1,
+  "rows": [
+    {
+      "sport": "soccer",
+      "market": "soccer_game_away",
+      "model": "soccer_game_v0_1_20260913",
+      "entity_key": "c44277ff0597923c6275930c59af3302",
+      "game_date": "2027-01-02",
+      "away": "Marseille",
+      "home": "Brest",
+      "away_name": "Marseille",
+      "home_name": "Brest",
+      "label": "Marseille at Brest -- Marseille win probability",
+      "proj_value": null,
+      "proj_prob": 0.408377,
+      "market_value": 0.392598243581508,
+      "actual_value": null,
+      "result": null,
+      "correct": null,
+      "error": null,
+      "projected_at": "2026-12-31T16:01:11.212938Z",
+      "graded_at": null,
+      "extra": {
+        "slot": "primary",
+        "league": "france_ligue_one",
+        "season": 2026,
+        "lead_hours": 48.0,
+        "kickoff_utc": "2027-01-02T16:00:00Z",
+        "market_p_away": 0.3925982435815082,
+        "market_p_draw": 0.2705705331039963,
+        "market_p_home": 0.3368312233144955,
+        "season_source": "derived",
+        "proj_draw_prob": 0.267796,
+        "name_resolution": "learned/learned",
+        "market_1x2_books": 6,
+        "proj_lambda_away": 1.46629,
+        "proj_lambda_home": 1.281163,
+        "proj_away_win_prob": 0.408377,
+        "proj_home_win_prob": 0.323827,
+        "market_1x2_snapshot": "2026-12-09",
+        "market_snapshot_type": "opening"
+      }
+    }
+  ]
+}
